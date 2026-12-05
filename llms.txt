@@ -1,0 +1,18 @@
+# OfertasGolf
+
+> Guías de compra, análisis de producto y ofertas de golf en español (España y México). Un bot vigila los precios de tiendas de golf a todas horas; cada producto tiene su página con el precio actual, el precio con el que se compara y su historial.
+
+## Secciones
+- [Ropa de golf](https://ofertasgolf.com/ropa/)
+- [Ofertas de golf en España](https://ofertasgolf.com/es/)
+- [Ofertas de golf en México](https://ofertasgolf.com/mx/)
+- [Cómo trabajamos](https://ofertasgolf.com/como-trabajamos/)
+
+## Datos
+- [Ofertas activas en JSON](https://ofertasgolf.com/ofertas.json)
+
+## Cómo funciona
+- Solo se publica una oferta si el precio baja al menos un 20%.
+- Con 7 días o más de historial se compara con la mediana de precios de los últimos 30 días; antes, con el precio de referencia de la tienda.
+- Los análisis usan fichas oficiales de los fabricantes y fuentes citadas; no se presentan pruebas que no se hayan hecho.
+- Los enlaces a tiendas son de afiliado.

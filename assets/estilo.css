@@ -1,0 +1,228 @@
+/* OfertasGolf: revista de compras de golf. Blanco, negro, titulares grandes y estrechos, acento dorado. */
+:root{
+  --negro:#0b0b0b; --tinta:#2e2e2e; --gris:#6b6b6b; --linea:#e6e6e6; --suave:#f4f4f2;
+  --oro:#c9a227; --oro-osc:#a88516; --verde:#0f3d2e; --rojo:#d8342b; --blanco:#fff;
+  --titular:"Bebas Neue",Impact,"Arial Narrow",sans-serif;
+  --texto:"Open Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--blanco);color:var(--tinta);font:16px/1.6 var(--texto)}
+a{color:inherit}
+img{display:block}
+.ancho{max-width:1240px;margin:auto;padding:0 20px}
+
+/* ---- cabecera */
+header{background:var(--negro);position:sticky;top:0;z-index:20}
+.cab{display:flex;align-items:stretch;min-height:84px}
+.logo{background:var(--verde);display:flex;flex-direction:column;justify-content:center;padding:10px 26px;text-decoration:none;flex:none}
+.logo .lema{color:var(--oro);font:700 11px/1 var(--texto);letter-spacing:.12em;text-transform:uppercase}
+.logo .nombre{color:#fff;font:400 38px/1 var(--titular);letter-spacing:.02em}
+.logo .nombre b{color:var(--oro);font-weight:400}
+.menu{display:flex;align-items:center;flex:1;overflow-x:auto;scrollbar-width:none;padding:0 10px}
+.menu a{color:#fff;text-decoration:none;font:600 15px/1 var(--texto);text-transform:uppercase;letter-spacing:.02em;padding:12px 16px;white-space:nowrap;border-bottom:3px solid transparent}
+.menu a:hover{border-bottom-color:var(--oro)}
+.cab .tg{align-self:center;margin:0 20px 0 auto;flex:none}
+
+/* ---- botones */
+.tg{background:var(--oro);color:var(--negro);font:700 13px/1 var(--texto);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;padding:12px 18px;border-radius:999px;white-space:nowrap}
+.pill{display:inline-block;border:2px solid var(--negro);color:var(--negro);font:800 14px/1 var(--texto);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;padding:13px 30px;border-radius:999px;white-space:nowrap}
+.pill:hover{background:var(--negro);color:#fff}
+.leer{color:var(--oro-osc);font-weight:700;font-size:15px}
+
+/* ---- portada: foto grande con tarjeta blanca encima */
+.destacado{position:relative;min-height:600px;background:#1a1a1a;display:flex;align-items:center;overflow:hidden}
+.destacado .fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.destacado .fondo.producto{object-fit:contain;background:#fff;padding:30px 45% 30px 30px}
+.destacado .fondo.sin{background:radial-gradient(circle at 25% 40%,#1f6b4b,var(--verde) 45%,#071c14);display:flex;align-items:center;padding-left:4vw;overflow:hidden}
+.destacado .fondo.sin span{font:400 clamp(160px,26vw,420px)/.8 var(--titular);color:rgba(201,162,39,.22);text-transform:uppercase;white-space:nowrap}
+.destacado .tarjeta{position:relative;margin-left:auto;margin-right:max(20px,calc((100vw - 1240px)/2 + 20px));background:rgba(255,255,255,.96);max-width:620px;padding:46px 56px}
+.destacado .kicker{font-size:22px!important}
+.destacado h1,.destacado h2{font:400 clamp(52px,7vw,96px)/.92 var(--titular);text-transform:uppercase;color:var(--negro);margin:8px 0 18px}
+.destacado h1 a,.destacado h2 a{text-decoration:none}
+.destacado p{margin:0 0 22px;font-size:17px}
+
+/* ---- titulares de sección */
+.seccion{padding:46px 0 10px}
+.seccion-cab{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
+.seccion-cab h1,.seccion-cab h2{font:400 clamp(48px,6vw,80px)/.9 var(--titular);text-transform:uppercase;color:var(--negro);margin:0}
+.seccion.negra{background:var(--negro);color:#fff;padding:50px 0;margin-top:40px}
+.seccion.negra .seccion-cab h1,.seccion.negra .seccion-cab h2{color:#fff}
+.seccion.negra .pill{border-color:#fff;color:#fff}
+.seccion.negra .pill:hover{background:#fff;color:var(--negro)}
+
+/* ---- tarjetas de artículo */
+.ultimo{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.ultimo .lado{display:flex;flex-direction:column}
+.arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
+.art{display:flex;flex-direction:column}
+.art-foto{position:relative;display:block;aspect-ratio:6/5;background:var(--suave);overflow:hidden}
+.art-foto img{width:100%;height:100%;object-fit:cover}
+.art-foto img.producto{object-fit:contain;background:#fff;padding:14px}
+.art-foto .etiqueta{position:absolute;left:0;bottom:0}
+.etiqueta{display:inline-block;background:var(--negro);color:#fff;font:800 13px/1 var(--texto);text-transform:uppercase;letter-spacing:.04em;padding:9px 16px}
+.sin-foto{display:flex;width:100%;height:100%;align-items:center;justify-content:center;background:var(--verde);color:var(--oro);font:400 64px/1 var(--titular);text-transform:uppercase}
+.art-info h3{font:700 22px/1.2 var(--texto);color:var(--negro);margin:18px 0 10px;letter-spacing:-.2px}
+.art-info h3 a{text-decoration:none}.art-info h3 a:hover{text-decoration:underline}
+.art-info p{margin:0 0 10px;color:var(--tinta)}
+.mini-art{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid var(--linea)}
+.mini-art .art-foto{aspect-ratio:1/1}
+.mini-art .etiqueta{font-size:12px;padding:7px 12px}
+.mini-art .sin-foto{font-size:34px}
+.mini-art h3{font:600 18px/1.35 var(--texto);margin:0 0 8px;color:var(--negro)}
+.mini-art h3 a{text-decoration:none}
+.kicker{font:400 20px/1 var(--titular)!important;letter-spacing:.04em;text-transform:uppercase;color:var(--oro-osc)!important;margin:0}
+
+/* ---- franjas de categorías */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.cats a{display:flex;align-items:flex-end;min-height:120px;padding:18px;background:#1c1c1c;border:1px solid #2c2c2c;color:#fff;text-decoration:none;font:400 38px/1 var(--titular);text-transform:uppercase}
+.cats a:hover{background:var(--verde);border-color:var(--oro)}
+
+/* ---- cabecera de páginas interiores */
+.hero{max-width:1240px;margin:auto;padding:34px 20px 8px}
+.hero h1{font:400 clamp(48px,7vw,88px)/.92 var(--titular);text-transform:uppercase;color:var(--negro);margin:6px 0 14px}
+.hero p{margin:0;max-width:820px;font-size:17px}
+.hero p a{color:var(--oro-osc);font-weight:700}
+.migas{font-size:13px;color:var(--gris);margin-bottom:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.migas a{text-decoration:none}.migas a:hover{text-decoration:underline}
+.paises{display:inline-flex;border:2px solid var(--negro);border-radius:999px;padding:3px;margin:0 0 14px}
+.paises a{font:700 13px/1 var(--texto);text-transform:uppercase;padding:9px 16px;border-radius:999px;text-decoration:none}
+.paises a.on{background:var(--negro);color:#fff}
+.filtros{max-width:1240px;margin:auto;padding:18px 20px;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
+.filtros a{flex:none;border:2px solid var(--negro);font:700 13px/1 var(--texto);text-transform:uppercase;padding:10px 18px;border-radius:999px;text-decoration:none}
+.filtros a.on,.filtros a:hover{background:var(--negro);color:#fff}
+.orden{max-width:1240px;margin:auto;padding:0 20px 8px;display:flex;justify-content:space-between;align-items:center;color:var(--gris);font-size:14px}
+.orden select{font:inherit;border:1px solid var(--linea);border-radius:6px;padding:6px 8px;background:#fff}
+
+/* ---- tarjetas de oferta */
+.lista{max-width:1240px;margin:auto;padding:8px 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.seccion .lista{padding:0 0 10px}
+.c{background:#fff;border:1px solid var(--linea);display:flex;flex-direction:column;transition:box-shadow .15s;color:var(--tinta)}
+.c:hover{box-shadow:0 10px 28px rgba(0,0,0,.10)}
+.foto{position:relative;aspect-ratio:1/1;background:#fff;display:block}
+.foto img{width:100%;height:100%;object-fit:contain;padding:14px}
+.dto{position:absolute;top:0;left:0;background:var(--rojo);color:#fff;font:400 24px/1 var(--titular);padding:8px 12px 6px}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1;border-top:1px solid var(--linea)}
+.tienda{font-size:12px;color:var(--gris);display:flex;justify-content:space-between;gap:6px;margin:0;text-transform:uppercase;letter-spacing:.03em}
+.marca{color:var(--negro);font-weight:800}
+.tit{font:600 16px/1.3 var(--texto);color:var(--negro);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tit a{text-decoration:none}.tit a:hover{text-decoration:underline}
+.precios{margin-top:auto;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.precio{font:400 34px/1 var(--titular);color:var(--negro);letter-spacing:.01em}
+.antes{color:var(--gris);font-size:14px}
+.ver{margin-top:8px;text-align:center;border:2px solid var(--negro);color:var(--negro);border-radius:999px;padding:10px;font:800 13px/1 var(--texto);text-transform:uppercase;letter-spacing:.03em;text-decoration:none}
+.ver:hover{background:var(--negro);color:#fff}
+.ver.grande{display:block;background:var(--negro);color:#fff;font-size:15px;padding:16px;margin:18px 0 8px}
+.ver.grande:hover{background:var(--verde);border-color:var(--verde)}
+.ver.gris{border-color:var(--gris);color:var(--gris)}
+.vacio{grid-column:1/-1;padding:30px 0;color:var(--gris)}
+
+/* ---- página de producto */
+.ficha{max-width:1240px;margin:auto;padding:8px 20px 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.ficha-foto{position:relative;background:#fff;border:1px solid var(--linea);aspect-ratio:1/1}
+.ficha-foto img{width:100%;height:100%;object-fit:contain;padding:24px}
+.ficha h1{font:400 clamp(44px,5vw,72px)/.92 var(--titular);text-transform:uppercase;color:var(--negro);margin:8px 0 16px}
+.ficha .precio{font-size:58px}
+.ficha .antes{font-size:20px}
+.resumen{font-size:17px}
+.aviso{background:#fdecea;color:#7a1f17;padding:12px 14px;border-left:4px solid var(--rojo)}
+.ficha-mas{max-width:1240px;margin:auto;padding:0 20px 20px}
+.ficha-mas>section{max-width:820px}
+.ficha-mas h2{font:400 46px/1 var(--titular);text-transform:uppercase;color:var(--negro);margin:30px 0 10px}
+.ficha-mas a{color:var(--oro-osc);font-weight:700}
+.hist{border-collapse:collapse;width:100%;max-width:460px;font-size:15px}
+.hist th,.hist td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--linea)}
+.hist th{text-transform:uppercase;font-size:12px;color:var(--gris)}
+
+/* ---- artículo */
+.articulo{max-width:820px;margin:auto;padding:30px 20px 30px}
+.articulo h1{font:400 clamp(52px,8vw,96px)/.9 var(--titular);text-transform:uppercase;color:var(--negro);margin:10px 0 16px}
+.entradilla{font-size:21px;line-height:1.5;color:var(--tinta);margin:0 0 18px}
+.firma{font-size:14px;color:var(--gris);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:12px 0;margin:0 0 14px}
+.aviso-af{font-size:13px;color:var(--gris);background:var(--suave);padding:12px 14px}
+.aviso-af a{color:var(--oro-osc)}
+.portada{width:100%;margin:14px 0}
+.indice{background:var(--suave);border-left:5px solid var(--oro);padding:16px 20px;margin:22px 0}
+.indice p{margin:0 0 6px;font:400 26px/1 var(--titular);text-transform:uppercase;color:var(--negro)}
+.indice ol{margin:0;padding-left:22px}
+.indice a{color:var(--negro);text-decoration:none}.indice a:hover{text-decoration:underline}
+.cuerpo{font-size:18px;line-height:1.75}
+.cuerpo h2{font:400 52px/.95 var(--titular);text-transform:uppercase;color:var(--negro);margin:40px 0 12px;scroll-margin-top:110px}
+.cuerpo h3{font:700 22px/1.3 var(--texto);color:var(--negro);margin:28px 0 8px}
+.cuerpo a{color:var(--oro-osc);font-weight:700}
+.cuerpo blockquote{margin:22px 0;padding:6px 22px;border-left:5px solid var(--oro);font-size:20px;font-style:italic}
+.cuerpo img{max-width:100%}
+.cuerpo code,.aviso code{background:var(--suave);padding:1px 5px}
+.caja{display:flex;gap:20px;align-items:center;border:2px solid var(--negro);padding:16px;margin:26px 0;line-height:1.4}
+.caja-foto{flex:none;width:150px;aspect-ratio:1/1;background:#fff}
+.caja-foto img{width:100%;height:100%;object-fit:contain}
+.caja-info{flex:1;display:flex;flex-direction:column;gap:8px}
+.caja-info .tienda{justify-content:flex-start}
+.caja-tit{margin:0;font-weight:700;font-size:18px}
+.caja-tit a{text-decoration:none;color:var(--negro)!important}
+.cuerpo .ver{color:var(--negro)}
+.cuerpo .ver:hover{color:#fff}
+.dto-txt{background:var(--rojo);color:#fff;font:400 20px/1 var(--titular);padding:5px 8px 3px}
+.lista.mini{padding:6px 0 12px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));line-height:1.5}
+.cuerpo .vacio{padding:14px 0}
+
+/* ---- Telegram y pie */
+.cta{background:var(--verde);color:#fff;margin-top:40px}
+.cta>div{max-width:1240px;margin:auto;padding:40px 20px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{font:400 54px/.95 var(--titular);text-transform:uppercase;margin:0 0 6px}
+.cta p{margin:0;opacity:.85}
+footer{background:var(--negro);color:#bdbdbd;font-size:14px}
+footer .ancho{padding:30px 20px}
+footer p{margin:8px 0}
+footer a{color:#fff}
+
+/* ---- tablet y móvil */
+@media (max-width:1000px){
+  .ultimo{grid-template-columns:1fr 1fr}
+  .ultimo .lado{grid-column:1/-1}
+  .destacado{min-height:0;flex-direction:column;align-items:stretch}
+  .destacado .fondo{position:relative;height:320px}
+  .destacado .fondo.producto{padding:20px}
+  .destacado .tarjeta{margin:-60px 16px 0;padding:28px 26px;max-width:none}
+}
+@media (max-width:1150px){
+  .cab{flex-wrap:wrap}
+  .menu{order:3;flex-basis:100%;border-top:1px solid #222;padding:0 6px}
+}
+@media (max-width:760px){
+  .cab{min-height:64px}
+  .logo{padding:8px 16px}
+  .logo .nombre{font-size:30px}
+  .logo .lema{font-size:9px}
+  .cab .tg{margin-right:12px;padding:9px 12px;font-size:11px}
+  .menu{order:3;flex-basis:100%;border-top:1px solid #222;padding:0 4px}
+  .menu a{font-size:13px;padding:12px 11px}
+  .ancho,.hero,.lista,.filtros,.orden,.ficha,.ficha-mas{padding-left:14px;padding-right:14px}
+  .seccion .lista{padding:0}
+  .ultimo{grid-template-columns:1fr}
+  .mini-art{grid-template-columns:110px 1fr;gap:14px}
+  .mini-art h3{font-size:16px}
+  .seccion-cab .pill{padding:10px 16px;font-size:12px}
+  .lista{grid-template-columns:1fr 1fr;gap:10px}
+  .info{padding:10px 10px 12px}
+  .tit{font-size:14px}
+  .tienda{font-size:10px}
+  .tienda time{display:none}
+  .precio{font-size:28px}
+  .antes{font-size:12px}
+  .dto{font-size:19px;padding:6px 9px 4px}
+  .ver{font-size:11px;padding:9px 6px}
+  .ficha{grid-template-columns:1fr;gap:16px}
+  .caja{flex-direction:column;align-items:stretch}
+  .caja-foto{width:100%;max-width:220px;margin:auto}
+  .cuerpo{font-size:17px}
+  .cuerpo h2{font-size:42px}
+  .cta h2{font-size:42px}
+}
+.ficha-info .tienda{justify-content:flex-start}
+.fecha{font-size:13px;color:var(--gris);margin:0}
+.fecha .leer{font-size:14px}
+.seccion.negra .fecha{color:#aaa}
+.seccion.negra .art-info h3,.seccion.negra .art-info p:not(.fecha){color:#fff}
+.seccion.negra .pill+.pill{margin-left:8px}
+.art-foto,.cats a{text-decoration:none}

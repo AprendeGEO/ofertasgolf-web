@@ -1,0 +1,5 @@
+# Se permite a todos los buscadores y asistentes de IA (GEO): queremos que nos citen.
+User-agent: *
+Allow: /
+
+Sitemap: https://ofertasgolf.com/sitemap.xml
