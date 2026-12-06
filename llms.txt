@@ -2,7 +2,11 @@
 
 > Guías de compra, análisis de producto y ofertas de golf en español (España y México). Un bot vigila los precios de tiendas de golf a todas horas; cada producto tiene su página con el precio actual, el precio con el que se compara y su historial.
 
+## Guías y noticias
+- [Callaway Quantum 2: seis drivers nuevos aparecen en la lista de la USGA](https://ofertasgolf.com/noticias/callaway-quantum-2-driver-lista-usga/): Callaway inscribe seis drivers Quantum 2 en la lista oficial de la USGA, uno con cabeza impresa en 3D. Qué se sabe y qué falta por confirmar.
+
 ## Secciones
+- [Palos de golf](https://ofertasgolf.com/palos/)
 - [Ofertas de golf en España](https://ofertasgolf.com/es/)
 - [Ofertas de golf en México](https://ofertasgolf.com/mx/)
 - [Cómo trabajamos](https://ofertasgolf.com/como-trabajamos/)
