@@ -3,7 +3,6 @@
 > Guías de compra, análisis de producto y ofertas de golf en español (España y México). Un bot vigila los precios de tiendas de golf a todas horas; cada producto tiene su página con el precio actual, el precio con el que se compara y su historial.
 
 ## Secciones
-- [Ropa de golf](https://ofertasgolf.com/ropa/)
 - [Ofertas de golf en España](https://ofertasgolf.com/es/)
 - [Ofertas de golf en México](https://ofertasgolf.com/mx/)
 - [Cómo trabajamos](https://ofertasgolf.com/como-trabajamos/)
