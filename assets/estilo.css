@@ -134,6 +134,10 @@ header{background:var(--negro);position:sticky;top:0;z-index:20}
 .hist{border-collapse:collapse;width:100%;max-width:460px;font-size:15px}
 .hist th,.hist td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--linea)}
 .hist th{text-transform:uppercase;font-size:12px;color:var(--gris)}
+.tabla{overflow-x:auto;margin:18px 0}
+.tabla table{border-collapse:collapse;width:100%;font-size:15px}
+.tabla th,.tabla td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--linea);vertical-align:top}
+.tabla th{text-transform:uppercase;font-size:12px;color:var(--gris)}
 
 /* ---- artículo */
 .articulo{max-width:820px;margin:auto;padding:30px 20px 30px}
