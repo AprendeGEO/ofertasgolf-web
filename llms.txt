@@ -3,6 +3,9 @@
 > Guías de compra, análisis de producto y ofertas de golf en español (España y México). Un bot vigila los precios de tiendas de golf a todas horas; cada producto tiene su página con el precio actual, el precio con el que se compara y su historial.
 
 ## Guías y noticias
+- [Jackson Koivun ficha por Foresight Sports y Bushnell Golf como embajador global](https://ofertasgolf.com/noticias/jackson-koivun-bushnell-foresight-embajador/): El ganador del 3M Open firma un acuerdo plurianual con Revelyst Golf Technology: usará los monitores de lanzamiento Foresight y los telémetros láser Bushnell.
+- [Cómo elegir un guante de golf: talla, material y cuándo usar uno de lluvia](https://ofertasgolf.com/guias/como-elegir-guante-de-golf/): Qué mano, cómo medir la talla, cabretta o sintético, guante de lluvia o de invierno y cuándo cambiarlo. Una guía para elegir bien tu guante de golf.
+- [Calentamiento antes de jugar al golf: rutina de 20 minutos paso a paso](https://ofertasgolf.com/entrenamiento/calentamiento-antes-de-jugar-golf/): Cómo calentar antes de una ronda de golf: movilidad, swings progresivos desde el wedge hasta el driver y un último repaso mental. Rutina sencilla en 20 minutos.
 - [TaylorMade cambia de dueño: Centroid la vende a un grupo inversor estadounidense](https://ofertasgolf.com/noticias/taylormade-venta-nuevos-duenos-2026/): Centroid acordó vender TaylorMade a un grupo de inversores de Estados Unidos por unos 2.850 millones de dólares. Qué se sabe y qué cambia para ti.
 - [Madera 3, 5 o 7: cómo elegir la madera de calle adecuada para tu juego](https://ofertasgolf.com/guias/madera-3-5-o-7-como-elegir-madera-de-calle/): Madera 3, madera 5 o madera 7: qué loft tiene cada una, para quién es y cómo decidir cuál llevar en la bolsa según tu nivel y tus distancias.
 - [Scottie Scheffler, jugador del año 2026: driver TaylorMade Qi4D, madera 7 y el resto de su bolsa](https://ofertasgolf.com/noticias/scottie-scheffler-material-jugador-del-ano-2026/): Scheffler gana su quinto premio seguido de jugador del año del PGA Tour. Repasamos su material de 2026, del driver Qi4D a la madera 7 y la bola Pro V1.
@@ -32,6 +35,7 @@
 - [GPS y telémetros de golf](https://ofertasgolf.com/tecnologia/)
 - [Bolsas y carros de golf](https://ofertasgolf.com/bolsas/)
 - [Zapatos de golf](https://ofertasgolf.com/calzado/)
+- [Guantes de golf](https://ofertasgolf.com/guantes/)
 - [Ofertas de golf en España](https://ofertasgolf.com/es/)
 - [Ofertas de golf en México](https://ofertasgolf.com/mx/)
 - [Cómo trabajamos](https://ofertasgolf.com/como-trabajamos/)
