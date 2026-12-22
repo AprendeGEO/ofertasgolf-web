@@ -3,6 +3,9 @@
 > Guías de compra, análisis de producto y ofertas de golf en español (España y México). Un bot vigila los precios de tiendas de golf a todas horas; cada producto tiene su página con el precio actual, el precio con el que se compara y su historial.
 
 ## Guías y noticias
+- [Qué ropa llevar para jugar al golf: código de vestimenta y qué evitar](https://ofertasgolf.com/guias/que-ropa-llevar-para-jugar-al-golf/): Qué ponerte para jugar al golf sin problemas: polo, pantalón o bermudas, calzado y lo que suelen prohibir los clubes. Lista de comprobación antes de salir.
+- [Cómo empezar a jugar al golf: guía paso a paso para principiantes](https://ofertasgolf.com/entrenamiento/como-empezar-a-jugar-al-golf/): Cómo empezar a jugar al golf sin agobios: campo de prácticas, clases, material mínimo, primera salida al campo y un plan de objetivos para tus primeros meses.
+- [Cómo mejorar el juego corto en golf: plan de práctica de 30 minutos](https://ofertasgolf.com/entrenamiento/como-mejorar-el-juego-corto/): Cómo mejorar el juego corto en golf: putt, chip, pitch y búnker con ejercicios concretos y un plan de práctica de 30 minutos que puedes repetir cada semana.
 - [Jackson Koivun ficha por Foresight Sports y Bushnell Golf como embajador global](https://ofertasgolf.com/noticias/jackson-koivun-bushnell-foresight-embajador/): El ganador del 3M Open firma un acuerdo plurianual con Revelyst Golf Technology: usará los monitores de lanzamiento Foresight y los telémetros láser Bushnell.
 - [Cómo elegir un guante de golf: talla, material y cuándo usar uno de lluvia](https://ofertasgolf.com/guias/como-elegir-guante-de-golf/): Qué mano, cómo medir la talla, cabretta o sintético, guante de lluvia o de invierno y cuándo cambiarlo. Una guía para elegir bien tu guante de golf.
 - [Calentamiento antes de jugar al golf: rutina de 20 minutos paso a paso](https://ofertasgolf.com/entrenamiento/calentamiento-antes-de-jugar-golf/): Cómo calentar antes de una ronda de golf: movilidad, swings progresivos desde el wedge hasta el driver y un último repaso mental. Rutina sencilla en 20 minutos.
@@ -35,6 +38,7 @@
 - [GPS y telémetros de golf](https://ofertasgolf.com/tecnologia/)
 - [Bolsas y carros de golf](https://ofertasgolf.com/bolsas/)
 - [Zapatos de golf](https://ofertasgolf.com/calzado/)
+- [Ropa de golf](https://ofertasgolf.com/ropa/)
 - [Guantes de golf](https://ofertasgolf.com/guantes/)
 - [Ofertas de golf en España](https://ofertasgolf.com/es/)
 - [Ofertas de golf en México](https://ofertasgolf.com/mx/)
