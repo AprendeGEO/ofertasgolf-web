@@ -247,3 +247,89 @@ footer a{color:#fff}
 .mn div a{display:block;padding:12px 14px;border-radius:8px;color:#1d211e;text-decoration:none;font:600 16px/1.3 var(--texto)}
 .mn div a:hover{background:#eef0ec}
 @media(max-width:900px){.mn{margin-right:12px}.mn summary{height:38px;padding:0 14px}}
+
+/* ==== MISMA ESTÉTICA QUE LAS OFERTAS (27/12/2026, lo pidió Santi): verde, fondo gris claro, tarjetas blancas redondeadas,
+   titulares en Open Sans y ancho de 900. Va al final para mandar sobre lo de arriba. Los colores y medidas son los de
+   ofertasgolf-prueba/plantilla/portada.css: si cambia uno, cambiar el otro. ==== */
+:root{--tinta:#1d211e;--gris:#59615b;--linea:#d9ddd7;--suave:#eef0ec;--oro-osc:#0f3d2e;--fondo:#eef0ec;--dorado:#e2bd43}
+body{background:var(--fondo);line-height:1.55}
+.ancho,.hero,.lista,.filtros,.orden,.ficha,.ficha-mas,.articulo,footer .ancho{max-width:900px;padding-left:12px;padding-right:12px}
+:focus-visible{outline:3px solid var(--dorado);outline-offset:2px}
+
+header{background:var(--verde);z-index:5}
+.cab{max-width:900px;margin:auto;padding:0 12px;min-height:0;flex-wrap:wrap;align-items:center}
+.logo{background:none;padding:10px 0}
+.logo .lema{display:none}
+.logo .nombre{font-size:30px;line-height:44px;letter-spacing:0}
+.logo .nombre b{color:var(--dorado)}
+.mn{margin:0 0 0 auto}
+.mn summary{height:44px;padding:0 14px;border-color:#6f9384}
+.menu{order:3;flex:0 0 100%;border:0;padding:0}
+.menu a{font-size:15px;line-height:1.45;text-transform:none;letter-spacing:0;padding:10px 12px;border:0}
+.menu a:hover{text-decoration:underline}
+
+.hero{padding-top:18px;padding-bottom:0}
+.migas{margin-bottom:8px}
+.hero h1,.ficha h1,.articulo h1{font:700 28px/1.25 var(--texto);text-transform:none;letter-spacing:-.2px;color:var(--tinta);margin:0 0 8px}
+.articulo h1{font-size:32px}
+.hero p{font-size:16px;color:var(--gris)}
+.seccion{padding:16px 0 0}
+.seccion-cab{margin-bottom:10px}
+.seccion-cab h1,.seccion-cab h2,.ficha-mas h2,.cta h2{font:700 21px/1.3 var(--texto);text-transform:none;color:var(--tinta)}
+.pill{border:0;background:#fff;color:var(--verde);text-transform:none;letter-spacing:0;font-size:14px;padding:13px 18px}
+.pill:hover{background:var(--verde);color:#fff}
+
+.arts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.art{background:#fff;border-radius:12px;overflow:hidden}
+.art-foto{aspect-ratio:3/2}
+.art-info{padding:0 16px 16px}
+.art-info h3,.art .etiqueta-txt+.art-info h3{font-size:19px;line-height:1.3;color:var(--tinta);margin:12px 0 6px}
+.art-info p{font-size:15px}
+.etiqueta-txt{border:0;padding:16px 16px 0;letter-spacing:0;text-transform:none;font-size:13px;color:var(--verde)}
+.art .etiqueta-txt+.art-info h3{margin-top:4px}
+.etiqueta{background:var(--verde);text-transform:none;letter-spacing:0;font-size:13px;font-weight:700;padding:7px 12px}
+.art-foto .etiqueta{left:12px;bottom:12px;border-radius:6px}
+.kicker{font:700 14px/1.4 var(--texto)!important;letter-spacing:0;text-transform:none}
+
+.paises{border:0;background:#fff}.paises a{text-transform:none;font-size:14px}.paises a.on{background:var(--verde)}
+.filtros a{border:0;background:#fff;text-transform:none;font-size:14px;padding:13px 16px}.filtros a.on,.filtros a:hover{background:var(--verde)}
+.c{border:0;border-radius:12px;overflow:hidden}
+.vacio{background:#fff;border-radius:12px;padding:20px!important}
+.dto{border-radius:6px;top:12px;left:12px;font:800 17px/1.4 var(--texto);padding:3px 9px}
+.precio{font:800 25px/1.2 var(--texto);color:var(--verde)}.ficha .precio{font-size:32px}
+.ver,.cuerpo .ver{border:0;background:var(--dorado);color:var(--tinta);text-transform:none;letter-spacing:0;font-size:15px;padding:14px}
+.ver:hover,.cuerpo .ver:hover{background:#d1ab30;color:var(--tinta)}
+.ver.grande{background:var(--dorado);color:var(--tinta)}
+.tienda{text-transform:none;letter-spacing:0}
+.ficha-foto{border:0;border-radius:12px;overflow:hidden}
+
+.articulo{background:#fff;border-radius:12px;max-width:876px;margin:12px auto 0;padding:22px 48px 30px}
+.entradilla{font-size:19px}
+.aviso-af,.indice{border-radius:10px}
+.indice{border-left:0}
+.indice p{font:700 18px/1.3 var(--texto);text-transform:none;color:var(--tinta)}
+.portada img{border-radius:12px}
+.cuerpo{font-size:17px;line-height:1.7}
+.cuerpo h2{font:700 24px/1.3 var(--texto);text-transform:none;color:var(--tinta);margin:34px 0 10px}
+.cuerpo h3{font-size:19px;color:var(--tinta)}
+.cuerpo blockquote{border-left-color:var(--dorado);font-size:18px}
+.cuerpo a,.leer,.aviso-af a{text-decoration:underline}
+.cuerpo a.ver{text-decoration:none}
+.cuerpo .caja{border:1px solid var(--linea);border-radius:12px}
+.hist th,.tabla th{text-transform:none;font-size:13px}
+
+/* el bloque grande de Telegram se esconde (el canal no existe): aquí irá WhatsApp */
+.cta{display:none}
+footer{background:none;color:var(--gris);font-size:13px;margin-top:18px}
+footer .ancho{padding-top:0;padding-bottom:20px}
+footer p{margin:6px 0}
+footer a{color:var(--gris)}
+
+@media(max-width:900px){.mn{margin-right:0}.articulo{margin:12px 12px 0}}
+@media(max-width:640px){
+  .arts{grid-template-columns:1fr}
+  .hero h1{font-size:24px}.articulo h1{font-size:26px}
+  .articulo{padding:16px 16px 24px}
+  .cuerpo h2{font-size:21px}
+  .logo .nombre{font-size:30px}
+}
