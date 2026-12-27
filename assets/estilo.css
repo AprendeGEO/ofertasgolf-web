@@ -333,3 +333,4 @@ footer a{color:var(--gris)}
   .cuerpo h2{font-size:21px}
   .logo .nombre{font-size:30px}
 }
+.art:has(>.etiqueta-txt){align-self:start}
