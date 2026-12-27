@@ -13,3 +13,7 @@ document.querySelectorAll("select.ordenar").forEach(function (sel) {
     items.forEach(function (i) { lista.appendChild(i); });
   });
 });
+// El menú desplegable se cierra al tocar fuera.
+document.addEventListener("click", function (ev) {
+  document.querySelectorAll("details.mn[open]").forEach(function (d) { if (!d.contains(ev.target)) d.open = false; });
+});
