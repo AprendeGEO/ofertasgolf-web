@@ -3,6 +3,9 @@
 > Guías de compra, análisis de producto y ofertas de golf en español (España y México). Un bot vigila los precios de tiendas de golf a todas horas; cada producto tiene su página con el precio actual, el precio con el que se compara y su historial.
 
 ## Guías y noticias
+- [¿Es legal el telémetro con slope en competición? Reglas 4.3 y G-5](https://ofertasgolf.com/guias/telemetro-con-slope-es-legal/): Qué dicen las Reglas de Golf (R&A y USGA) sobre el telémetro con pendiente (slope): cuándo se puede usar, la Regla Local G-5 y qué comprobar antes de salir.
+- [Cómo corregir el hook (gancho) en golf: causas y ejercicios](https://ofertasgolf.com/entrenamiento/como-corregir-el-hook/): Qué es el hook, por qué la bola se va a la izquierda de golpe (para un diestro) y cómo corregirlo con agarre, alineación, posición de bola y 3 ejercicios.
+- [Cómo salir del búnker de green: técnica paso a paso](https://ofertasgolf.com/entrenamiento/como-salir-del-bunker/): Cómo salir de un búnker junto al green: cara abierta, entrada en la arena, bounce, aceleración y ejercicio de la línea en la arena, con las reglas básicas.
 - [Compresión de la bola de golf: qué es y cuál te conviene](https://ofertasgolf.com/guias/compresion-de-la-bola-de-golf/): Qué significa la compresión de una bola de golf, qué rangos se usan, qué dicen las pruebas sobre la velocidad de swing y cómo elegir sin obsesionarte.
 - [Ropa de golf para invierno: cómo vestirse por capas sin perder swing](https://ofertasgolf.com/guias/ropa-de-golf-para-invierno/): Qué ponerte para jugar al golf con frío, viento o lluvia: capa base, capa media, chaleco, cortavientos e impermeable, paso a paso.
 - [Cómo dejar de golpear la tierra antes que la bola (golpe «fat»)](https://ofertasgolf.com/entrenamiento/como-dejar-de-golpear-la-tierra/): Por qué el palo toca el suelo antes que la bola, cuáles son las causas más comunes y 4 ejercicios para golpear primero la bola y después el césped.
